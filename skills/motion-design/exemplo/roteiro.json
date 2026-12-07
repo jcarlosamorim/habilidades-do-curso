@@ -1,0 +1,37 @@
+{
+  "marca": "@seuperfil",
+  "cores": { "fundo": "#0b1220", "texto": "#f8fafc", "destaque": "#22d3ee" },
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "titulo": "Você responde a mesma pergunta todo dia?",
+      "destaque": "mesma",
+      "fala": "Se você responde a mesma pergunta do cliente todo dia, esse vídeo é pra você."
+    },
+    {
+      "tipo": "frase",
+      "titulo": "O problema não é o cliente",
+      "destaque": "cliente",
+      "fala": "O problema não é o cliente perguntar. É a resposta morar só na sua cabeça."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Resolva em três passos",
+      "itens": ["Anote as perguntas repetidas", "Escreva uma resposta para cada", "Entregue tudo para um agente"],
+      "fala": "Primeiro, anote as perguntas que se repetem. Depois, escreva uma resposta boa para cada uma. Por último, entregue isso para um agente."
+    },
+    {
+      "tipo": "comparacao",
+      "titulo": "O que muda no seu dia",
+      "antes": "Parar o trabalho para responder",
+      "depois": "Revisar o que o agente preparou",
+      "fala": "Antes, você parava o trabalho para responder. Agora, você só revisa o que o agente preparou."
+    },
+    {
+      "tipo": "fechamento",
+      "titulo": "Comece pela pergunta mais repetida",
+      "chamada": "Salve este vídeo",
+      "fala": "Comece hoje pela pergunta que mais se repete. E salve este vídeo para não esquecer."
+    }
+  ]
+}
